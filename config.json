@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "idle_seconds": 60,
+  "cycle_seconds": 120,
+  "auto_cycle": true,
+  "random_cycle": true,
+  "default_mode": 0,
+  "default_palette": 0,
+  "max_brightness": 0.95,
+  "pulse_strength": 1.27,
+  "binary_speed": 0.58,
+  "show_track_info": true,
+  "holiday_mode": true,
+  "inhibit_on_video": true
+}
